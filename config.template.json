@@ -1,0 +1,20 @@
+{
+  "credentials": {
+    "apiKey": "YOUR_API_KEY",
+    "apiSecret": "YOUR_API_SECRET",
+    "accessToken": "YOUR_ACCESS_TOKEN",
+    "accessTokenSecret": "YOUR_ACCESS_TOKEN_SECRET",
+    "bearerToken": "YOUR_BEARER_TOKEN"
+  },
+  "settings": {
+    "dryRun": true,
+    "niche": "tech",
+    "language": "zh",
+    "timezone": "Asia/Shanghai",
+    "maxTweetsPerDay": 7,
+    "maxRepliesPerHour": 20,
+    "minViralScore": 40,
+    "autoReply": true,
+    "autoLike": true
+  }
+}

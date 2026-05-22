@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Data files (contain runtime state & credentials)
+data/
+!data/.gitkeep
+
+# Logs
+logs/
+!logs/.gitkeep
+
+# Cache
+cache/
+
+# Config with credentials
+config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
